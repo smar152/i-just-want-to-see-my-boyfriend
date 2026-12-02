@@ -146,6 +146,25 @@ const comics = [
     </div>
       `,
   },
+  {
+    title: "Cheating at drawing",
+    alt: "Gossip",
+    date: "2026-11-25",
+    images: [
+      {
+        url: "/img/pages/page08-ijwtsmb-smar.png",
+        alt: "Gossip",
+        width: 900,
+      },
+    ],
+    hoverTitle: "Gossip",
+    blogPost: `
+    <div>
+      <p>I still don't know if anyone is reading these, but I'm here to report that writing the blog post last week did have an impact on my life - I started actually giving some time to writing my Big Comic (TM). This is the 5th day in a row that I'm in a neighborhood café to give some time to it - even if I write 10 minutes a day it makes a big difference. I will have nothing to show for it for a long time, but I'm still enjoying the bite size progress!</p>
+      <p>As for this page - one thing that's made me more confident in making comics is that things don't have to look like the things they are - as long as they give you the general idea, it's a successful drawing. I shudder at the thought of someone thinking they actually have to draw every bottle in the shelf just because they decided to draw a pharmacy indoor scene. I just give you the general vibes using two colors, you get what it's meant to be, I get to play with silly lines and scribbles, we all win. Maybe in the future my lines will get sillier even, who knows!</p>
+    </div>
+      `,
+  },
 ];
 
 export default comics;
