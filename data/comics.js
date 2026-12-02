@@ -149,7 +149,7 @@ const comics = [
   {
     title: "Cheating at drawing",
     alt: "Gossip",
-    date: "2026-11-25",
+    date: "2026-12-02",
     images: [
       {
         url: "/img/pages/page08-ijwtsmb-smar.png",
