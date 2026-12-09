@@ -165,6 +165,25 @@ const comics = [
     </div>
       `,
   },
+  {
+    title: "Alien shit",
+    alt: "'empathy'",
+    date: "2026-12-09",
+    images: [
+      {
+        url: "/img/pages/page09-ijwtsmb-smar.png",
+        alt: "'empathy'",
+        width: 900,
+      },
+    ],
+    hoverTitle: "'empathy'",
+    blogPost: `
+    <div>
+      <p>Last week I forgot to tell anyone I posted an update. I didn't post on social media. Sadly I still haven't added analytics so I have no idea how much it impacted traffic, if such a word applies to this comic.</p>
+      <p>I can report I'm still going out to local cafés and writing my Big Comic (TM)! New ideas come on an almost daily basis, which is weird for me. I usually struggle on what to even write about. Yesterday a new thought occurred - that I'm now in the stage of adding a lot of things that might eventually get cut. I've heard tales of this!</p>
+    </div>
+      `,
+  },
 ];
 
 export default comics;
