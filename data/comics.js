@@ -184,6 +184,27 @@ const comics = [
     </div>
       `,
   },
+  {
+    title: "This page is bigger on paper",
+    alt: "Greece discovered alerts in 2020 and hasn't stopped playing with them.",
+    date: "2026-12-09",
+    images: [
+      {
+        url: "/img/pages/page10-11-ijwtsmb-smar.png",
+        alt: "Greece discovered alerts in 2020 and hasn't stopped playing with them.",
+        width: 900,
+      },
+    ],
+    hoverTitle:
+      "Greece discovered alerts in 2020 and hasn't stopped playing with them.",
+    blogPost: `
+    <div>
+      <p>I'm writing to you from the library of the university I graduated 6,5 years ago but just now came in to get my degree! It feels weirdly normal, and things have changed only a tiny bit visually. I used to come to this library a lot. It's not much of a library but I liked having a quiet reading / writing space. I remember I was trying to read Gender Trouble in here, one hand in the dictionary every two other words. I never got past the introduction. The campus also reminds me of the first OMG Lesbians issues - I was trying to find the time to make them while also studying.</p>
+      <p>It took 18 years but hey I got the degree in my hands! (I actually graduated in 2020 so there was no ceremony, and then it was never a priority to come here and get it.)</p>
+      <p>Anyway, this page is a spread on paper. It was difficult for me color wise, thankfully I have friends with color skills who helped a lot with ideas on how to make it work! I'm happy with how it turned out. One of the experiments of this comic. Can you tell which location in Athens this is?</p>
+    </div>
+      `,
+  },
 ];
 
 export default comics;
