@@ -187,7 +187,7 @@ const comics = [
   {
     title: "This page is bigger on paper",
     alt: "Greece discovered alerts in 2020 and hasn't stopped playing with them.",
-    date: "2026-12-09",
+    date: "2026-12-16",
     images: [
       {
         url: "/img/pages/page10-11-ijwtsmb-smar.png",
@@ -202,6 +202,26 @@ const comics = [
       <p>I'm writing to you from the library of the university I graduated 6,5 years ago but just now came in to get my degree! It feels weirdly normal, and things have changed only a tiny bit visually. I used to come to this library a lot. It's not much of a library but I liked having a quiet reading / writing space. I remember I was trying to read Gender Trouble in here, one hand in the dictionary every two other words. I never got past the introduction. The campus also reminds me of the first OMG Lesbians issues - I was trying to find the time to make them while also studying.</p>
       <p>It took 18 years but hey I got the degree in my hands! (I actually graduated in 2020 so there was no ceremony, and then it was never a priority to come here and get it.)</p>
       <p>Anyway, this page is a spread on paper. It was difficult for me color wise, thankfully I have friends with color skills who helped a lot with ideas on how to make it work! I'm happy with how it turned out. One of the experiments of this comic. Can you tell which location in Athens this is?</p>
+    </div>
+      `,
+  },
+  {
+    title: "This page is bigger on paper",
+    alt: "oh well",
+    date: "2026-12-23",
+    images: [
+      {
+        url: "/img/pages/page12-ijwtsmb-smar.png",
+        alt: "oh well",
+        width: 900,
+      },
+    ],
+    hoverTitle: "oh well",
+    blogPost: `
+    <div>
+      <p>Randomly changing the shirt on every panel was one of my favorite things about making this comic. I stole this from Alison Bechdel, who used to write a different slogan in every panel a t-shirt would appear on Dykes to Watch Out For. Comics are fun!</p>
+      <p>Today was a milestone for my Big Comic (TM)'s  script. I decided to move forward to drafting the 2nd Act. Since I started going to cafes every day and working on it, I had only wrote the draft for Act 1 (out of 3). It's, again, a very rough draft, but it still felt big to move to the next step. I have little idea what happens now. I'm excited to find out!</p>
+      <p>One of the biggest lessons so far is focusing on the thing that is in front of you instead of the general chaos of the entire story. Who knew!</p>
     </div>
       `,
   },
