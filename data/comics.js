@@ -206,7 +206,7 @@ const comics = [
       `,
   },
   {
-    title: "This page is bigger on paper",
+    title: "Shirt might change without notice",
     alt: "oh well",
     date: "2026-12-23",
     images: [
