@@ -206,7 +206,7 @@ const comics = [
       `,
   },
   {
-    title: "Shirt might change without notice",
+    title: "Shirt subject to change without notice",
     alt: "oh well",
     date: "2026-12-23",
     images: [
@@ -220,7 +220,7 @@ const comics = [
     blogPost: `
     <div>
       <p>Randomly changing the shirt on every panel was one of my favorite things about making this comic. I stole this from Alison Bechdel, who used to write a different slogan in every panel a t-shirt would appear on Dykes to Watch Out For. Comics are fun!</p>
-      <p>Today was a milestone for my Big Comic (TM)'s  script. I decided to move forward to drafting the 2nd Act. Since I started going to cafes every day and working on it, I had only wrote the draft for Act 1 (out of 3). It's, again, a very rough draft, but it still felt big to move to the next step. I have little idea what happens now. I'm excited to find out!</p>
+      <p>Today was a milestone for my Big Comic (TM)'s  script. I decided to move forward to drafting the 2nd Act. Since I started going to cafes every day and working on it, I had only focused on writing the draft for Act 1 (out of 3). It's, again, a very rough draft, but it still felt big to move to the next step. I have little idea what happens now. I'm excited to find out!</p>
       <p>One of the biggest lessons so far is focusing on the thing that is in front of you instead of the general chaos of the entire story. Who knew!</p>
     </div>
       `,
